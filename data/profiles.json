@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Bot1",
+    "matches": 0,
+    "wins": 0,
+    "totalPoints": 0
+  },
+  {
+    "id": 2,
+    "name": "Bot2",
+    "matches": 0,
+    "wins": 0,
+    "totalPoints": 0
+  },
+  {
+    "id": 3,
+    "name": "Bot3",
+    "matches": 0,
+    "wins": 0,
+    "totalPoints": 0
+  },
+  {
+    "id": 4,
+    "name": "Ali",
+    "matches": 0,
+    "wins": 0,
+    "totalPoints": 0
+  }
+]
